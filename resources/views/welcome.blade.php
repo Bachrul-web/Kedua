@@ -21,13 +21,12 @@
             <!-- Header -->
             <div class="text-center mb-12">
                 <h1 class="text-white text-4xl sm:text-6xl font-extrabold drop-shadow-lg">
-                    Penduduk App
+                    Kerobokan Data Web
                 </h1>
                 <p class="text-white/90 mt-2 text-lg">
                     Silakan pilih portal Anda untuk melanjutkan
                 </p>
             </div>
-
             <!-- 2 Cards -->
             <div class="grid md:grid-cols-2 gap-8 w-full px-4">
 
